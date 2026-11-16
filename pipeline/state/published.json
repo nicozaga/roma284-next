@@ -72,9 +72,9 @@
     },
     "weekend-a-piacenza": {
       "event_id": "roundup",
-      "date": "2026-11-09",
+      "date": "2026-11-16",
       "title": "weekend roundup",
-      "refreshed": "2026-11-09"
+      "refreshed": "2026-11-16"
     },
     "cibus-tec-2026": {
       "event_id": "cibus-tec-2026",
@@ -423,7 +423,8 @@
         "pl": "/pl/blog/placebo-assago-unipol-forum-2026/",
         "ja": "/ja/blog/placebo-assago-unipol-forum-2026/",
         "zh-cn": "/zh-cn/blog/placebo-assago-unipol-forum-2026/"
-      }
+      },
+      "cleaned": "2026-11-16"
     },
     "tm-zg9rmiynyzed6a": {
       "event_id": "tm-ZG9rmIYnyZed6A",
@@ -457,7 +458,8 @@
         "pl": "/pl/blog/placebo-assago-unipol-forum-2026/",
         "ja": "/ja/blog/placebo-assago-unipol-forum-2026/",
         "zh-cn": "/zh-cn/blog/placebo-assago-unipol-forum-2026/"
-      }
+      },
+      "cleaned": "2026-11-16"
     },
     "tm-z59rmiynyza7a": {
       "event_id": "tm-Z59rmIYnyZA7a",
@@ -491,7 +493,8 @@
         "pl": "/pl/blog/marco-masini-assago-unipol-forum-2026/",
         "ja": "/ja/blog/marco-masini-assago-unipol-forum-2026/",
         "zh-cn": "/zh-cn/blog/marco-masini-assago-unipol-forum-2026/"
-      }
+      },
+      "cleaned": "2026-11-16"
     },
     "tm-zf98xzkrzekeaezup5qqkr": {
       "event_id": "tm-Zf98xZKrZekeaeZup5QQKr",
@@ -630,7 +633,8 @@
         "pl": "/pl/blog/nayt-noi-individui-tour-assago-piacenza/",
         "ja": "/ja/blog/nayt-live-assago-milan-hotel-guide/",
         "zh-cn": "/zh-cn/blog/nayt-concert-assago-milan-hotel-guide/"
-      }
+      },
+      "cleaned": "2026-11-16"
     },
     "tm-zf98xzkrzea61dzup5qqkr": {
       "event_id": "tm-Zf98xZKrZeA61dZup5QQKr",
@@ -734,7 +738,8 @@
         "pl": "/pl/blog/nayt-assago-2026-nocleg-przyjazny-zwierzetom-piacenza/",
         "ja": "/ja/blog/nayt-assago-2026-pet-friendly-piacenza/",
         "zh-cn": "/zh-cn/blog/nayt-assago-2026-pet-friendly-piacenza/"
-      }
+      },
+      "cleaned": "2026-11-16"
     },
     "tm-z59rmiynyz1vf": {
       "event_id": "tm-Z59rmIYnyZ1vF",

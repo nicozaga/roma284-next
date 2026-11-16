@@ -1,47 +1,81 @@
 ---
-title: "Weekend a Piacenza: Fiera dei Vini e concerti a Milano"
-description: "Il prossimo weekend a Piacenza: Fiera dei Vini a Piacenza Expo dal 14 al 16 novembre, più concerti nel Milanese con Mengoni, The Pretty Reckless e Korn."
-pubDate: 2026-11-09
+title: "Weekend a Piacenza: fiere, concerti e Milano in treno"
+description: "Il prossimo weekend a Piacenza: ultimi giorni della Fiera dei Vini a Piacenza Expo, Piace Mattoncini in arrivo e Korn, Mengoni e Aiello a Milano."
+pubDate: 2026-11-16
 category: "Eventi"
 lang: "it"
 translationKey: "weekend-a-piacenza"
 ---
 
-Il weekend del 14–16 novembre ha un appuntamento forte in città, la Fiera dei Vini a Piacenza Expo, e una settimana ricca di concerti nel Milanese, raggiungibili in treno. Ecco cosa segnare in agenda.
+Settimana di fiere a Piacenza Expo e di concerti a Milano, raggiungibile in treno da Piacenza. Ecco cosa segnarsi per i prossimi giorni.
 
 ## Fiere
 
-**Fiera dei Vini** – dal 14 al 16 novembre, Piacenza Expo (Piacenza). È l'appuntamento di settore del weekend: se hai in programma di visitarla, o ci vieni per lavoro, conviene organizzare per tempo il pernottamento. Trovi altre date in [calendario fiere](/fiere/). [Scheda ufficiale](https://www.aefi.it/it/manifestazione/fiera-dei-vini-2026-62559).
+**Fiera dei Vini**
+- Quando: dal 14 al 16 novembre 2026, quindi sono gli ultimi giorni
+- Dove: Piacenza Expo, Piacenza
+- Perché vale: è l'appuntamento enologico del momento ed è in città. Si raggiunge senza dover uscire dal territorio.
+
+**Piace Mattoncini**
+- Quando: 28 e 29 novembre 2026
+- Dove: Piacenza Expo, Piacenza
+- Perché vale: è il prossimo evento in fiera, da mettere in agenda se pianifichi con anticipo il fine settimana successivo.
+
+Per il calendario completo delle manifestazioni c'è la pagina dedicata alle [fiere a Piacenza](/fiere/).
 
 ## Concerti e musica
 
-Niente concerti a Piacenza questa settimana, ma Milano e dintorni offrono molto. Sono tutti eventi fuori città: verifica sempre orari e biglietti sulle pagine ufficiali.
+Il calendario live di Milano è fitto, e Piacenza è comodamente collegata a Milano in treno. Si può quindi scegliere la serata e tornare a dormire in una città più tranquilla.
 
-**Nei prossimi giorni a Milano**
+**Korn**
+- Quando: 21 novembre 2026
+- Dove: Unipol Forum, Assago (Milano)
+- Perché vale: è il concerto internazionale più grosso della settimana, di sabato.
 
-- **Pitbull – I'm Back**, 9 novembre, Unipol Dome (Milano): il tour del cantante, in una delle arene principali della città.
-- **Mauro Ermanno Giovanardi + Special Guests**, 9 novembre, Santeria Toscana 31 (Milano): serata per chi ama il cantautorato italiano.
-- **Marco Mengoni – Residency Allo Sbagliato**, 10, 11, 13 e 14 novembre, Teatro Principe (Milano): più date per la residency, comoda se vuoi scegliere la sera.
-- **The Kid LAROI – A Perfect World Tour**, 12 novembre, Fabrique (Milano): una data live del tour.
-- **Gulino (Marta sui Tubi)**, 13 novembre, Q-HUB (Milano): set live del cantautore.
+**Marco Mengoni – Residency Allo Sbagliato**
+- Quando: 17, 18 e 20 novembre 2026
+- Dove: Allo Sbagliato – Teatro Principe, Milano
+- Perché vale: più date a disposizione, quindi è facile trovare la serata che si incastra col tuo programma.
 
-**Nel weekend**
+**22Simba – Miria Live Tour**
+- Quando: 16 e 17 novembre 2026
+- Dove: Fabrique, Milano
+- Perché vale: due serate consecutive per la tappa milanese del tour.
 
-- **The Pretty Reckless – Dear God Tour**, 14 novembre, Fabrique (Milano): rock dal vivo per iniziare il weekend.
-- **Special Stage – Finale 2026**, 15 novembre, Santeria Toscana 31 (Milano): la finale di fine stagione.
+**Aiello**
+- Quando: 19 novembre 2026
+- Dove: Fabrique, Milano
+- Perché vale: una serata live in una delle sale più note della città.
 
-**Da segnare per il weekend dopo**
+**Artemas – LOVERCORE / GETTING UP TO NO GOOD Tour**
+- Quando: 20 novembre 2026
+- Dove: Fabrique, Milano
+- Perché vale: apre il fine settimana con un concerto del tour.
 
-- **Korn**, 21 novembre, Unipol Forum (Assago): se stai già pensando al prossimo fine settimana.
+**Jose Gonzaléz**
+- Quando: 17 novembre 2026
+- Dove: Alcatraz, Milano
+- Perché vale: un nome per chi preferisce un ascolto più raccolto.
 
-Per altre idee consulta la pagina su [eventi e appuntamenti](/eventi-milano/).
+**LEAP – Entropy World Tour**
+- Quando: 17 novembre 2026
+- Dove: Magazzini Generali, Milano
+- Perché vale: una data del tour mondiale in uno storico locale milanese.
 
-## In città
+**The Molotovs**
+- Quando: 16 novembre 2026
+- Dove: Santeria Toscana 31, Milano
+- Perché vale: concerto a inizio settimana per chi è già in zona.
 
-Se unisci la fiera a un concerto nel Milanese, Piacenza fa da base tranquilla: il centro storico è calmo la sera e la città è comodamente collegata a Milano in treno.
+**Live Session – Allo Sbagliato**
+- Quando: 19 novembre 2026
+- Dove: Allo Sbagliato – Teatro Principe, Milano
+- Perché vale: una serata con più artisti: prima stanza a destra, Gioia Lucia, Angelica Bove e IL MAESTRALE.
 
-## Dove stare
+Per chi pensa a una trasferta musicale, ecco qualche idea su [come soggiornare vicino a Milano](/dormire-vicino-milano/). Altri appuntamenti sono nella pagina [eventi a Piacenza](/eventi-milano/).
 
-[Roma284](/prenota/) è un appartamento di 50 m² in pieno centro storico, a circa 9 minuti a piedi dalla stazione: comodo per spostarti in treno e per raggiungere a piedi il centro. Ha self check-in con smart lock dalle 15:00, WiFi in fibra 1 Gbit/s, cucina attrezzata e un patio privato per rilassarti a fine giornata. Gli animali sono sempre ammessi, gratis.
+## Una base comoda a Piacenza
 
-Se vuoi fermarti per il weekend, [prenota il tuo soggiorno](/prenota/): prenotando in diretta puoi risparmiare fino al 15% in meno.
+Che tu venga per la fiera o per un concerto a Milano, Roma284 è in Via Roma 284, nel centro storico, a pochi minuti a piedi dalla stazione. L'ingresso è autonomo con smart lock dalle 15:00, c'è il WiFi in fibra, la cucina è attrezzata e il patio privato è comodo per il rientro dopo la serata. Gli animali sono sempre ammessi, gratis.
+
+Prenotando in diretta si può risparmiare fino al 15% in meno. [Controlla le date e prenota il soggiorno](/prenota/).
