@@ -1,81 +1,44 @@
 ---
-title: "Weekend a Piacenza: fiere, concerti e Milano in treno"
-description: "Il prossimo weekend a Piacenza: ultimi giorni della Fiera dei Vini a Piacenza Expo, Piace Mattoncini in arrivo e Korn, Mengoni e Aiello a Milano."
-pubDate: 2026-11-16
+title: "Il prossimo weekend a Piacenza: mattoncini e musica"
+description: "Weekend a Piacenza 28-29 novembre: PIACE MATTONCINI a Piacenza Expo e l'Orchestra Sinfonica di Milano al Teatro Municipale. Concerti a Milano in treno."
+pubDate: 2026-11-23
 category: "Eventi"
 lang: "it"
 translationKey: "weekend-a-piacenza"
 ---
 
-Settimana di fiere a Piacenza Expo e di concerti a Milano, raggiungibile in treno da Piacenza. Ecco cosa segnarsi per i prossimi giorni.
-
-## Fiere
-
-**Fiera dei Vini**
-- Quando: dal 14 al 16 novembre 2026, quindi sono gli ultimi giorni
-- Dove: Piacenza Expo, Piacenza
-- Perché vale: è l'appuntamento enologico del momento ed è in città. Si raggiunge senza dover uscire dal territorio.
-
-**Piace Mattoncini**
-- Quando: 28 e 29 novembre 2026
-- Dove: Piacenza Expo, Piacenza
-- Perché vale: è il prossimo evento in fiera, da mettere in agenda se pianifichi con anticipo il fine settimana successivo.
-
-Per il calendario completo delle manifestazioni c'è la pagina dedicata alle [fiere a Piacenza](/fiere/).
+Il weekend del 28 e 29 novembre a Piacenza ha due appuntamenti da segnare: una fiera dedicata ai mattoncini a Piacenza Expo e un concerto sinfonico al Teatro Municipale. Chi vuole allargare il programma trova anche diversi concerti a Milano, comodamente raggiungibile in treno.
 
 ## Concerti e musica
 
-Il calendario live di Milano è fitto, e Piacenza è comodamente collegata a Milano in treno. Si può quindi scegliere la serata e tornare a dormire in una città più tranquilla.
+**Orchestra Sinfonica di Milano** 
+Quando: sabato 28 novembre, ore 20:30. 
+Dove: Teatro Municipale, Piacenza. 
+Perché vale: è la serata giusta per chi cerca un concerto in città, a pochi passi dal centro storico. Il programma completo è sul [calendario dei Teatri di Piacenza](https://teatripiacenza.it/calendario/).
 
-**Korn**
-- Quando: 21 novembre 2026
-- Dove: Unipol Forum, Assago (Milano)
-- Perché vale: è il concerto internazionale più grosso della settimana, di sabato.
+## Fiere
 
-**Marco Mengoni – Residency Allo Sbagliato**
-- Quando: 17, 18 e 20 novembre 2026
-- Dove: Allo Sbagliato – Teatro Principe, Milano
-- Perché vale: più date a disposizione, quindi è facile trovare la serata che si incastra col tuo programma.
+**PIACE MATTONCINI** 
+Quando: sabato 28 e domenica 29 novembre. 
+Dove: Piacenza Expo. 
+Perché vale: un appuntamento di due giorni per gli appassionati di mattoncini, facile da inserire in un weekend in città. Per altre date in calendario, guarda la pagina sulle [fiere a Piacenza](/fiere/).
 
-**22Simba – Miria Live Tour**
-- Quando: 16 e 17 novembre 2026
-- Dove: Fabrique, Milano
-- Perché vale: due serate consecutive per la tappa milanese del tour.
+## Fuori città: concerti a Milano
 
-**Aiello**
-- Quando: 19 novembre 2026
-- Dove: Fabrique, Milano
-- Perché vale: una serata live in una delle sale più note della città.
+Se ti va di muoverti, Milano è a poco più di mezz'ora–un'ora di treno da Piacenza, a seconda della corsa. Ecco alcune date vicine al weekend:
 
-**Artemas – LOVERCORE / GETTING UP TO NO GOOD Tour**
-- Quando: 20 novembre 2026
-- Dove: Fabrique, Milano
-- Perché vale: apre il fine settimana con un concerto del tour.
+- **Marco Mengoni – Residency Allo Sbagliato**: Allo Sbagliato - Teatro Principe, sabato 28 e domenica 29 novembre (e ancora il 1° e il 2° dicembre).
+- **Sayf, Matsby – Allo Sbagliato**: venerdì 27 novembre, Allo Sbagliato - Teatro Principe.
+- **Saint Levant – AFANDI WORLD TOUR**: giovedì 26 novembre, Alcatraz.
+- **Polyphia – BE NOT AFRAID World Tour**: mercoledì 25 novembre, Alcatraz.
+- **Freya Skye – Stars Align Tour**: mercoledì 25 novembre, Fabrique.
+- **KNEECAP**: martedì 24 novembre, Alcatraz.
+- **Vegas Jones – Chicnisello – 10 Anni Dall'inizio di Tutto**: martedì 1° dicembre, Fabrique.
 
-**Jose Gonzaléz**
-- Quando: 17 novembre 2026
-- Dove: Alcatraz, Milano
-- Perché vale: un nome per chi preferisce un ascolto più raccolto.
-
-**LEAP – Entropy World Tour**
-- Quando: 17 novembre 2026
-- Dove: Magazzini Generali, Milano
-- Perché vale: una data del tour mondiale in uno storico locale milanese.
-
-**The Molotovs**
-- Quando: 16 novembre 2026
-- Dove: Santeria Toscana 31, Milano
-- Perché vale: concerto a inizio settimana per chi è già in zona.
-
-**Live Session – Allo Sbagliato**
-- Quando: 19 novembre 2026
-- Dove: Allo Sbagliato – Teatro Principe, Milano
-- Perché vale: una serata con più artisti: prima stanza a destra, Gioia Lucia, Angelica Bove e IL MAESTRALE.
-
-Per chi pensa a una trasferta musicale, ecco qualche idea su [come soggiornare vicino a Milano](/dormire-vicino-milano/). Altri appuntamenti sono nella pagina [eventi a Piacenza](/eventi-milano/).
+Prima di partire, verifica orari e disponibilità sui canali ufficiali di ciascun evento. Per altre idee, trovi una panoramica negli [eventi a Piacenza](/eventi-milano/).
 
 ## Una base comoda a Piacenza
 
-Che tu venga per la fiera o per un concerto a Milano, Roma284 è in Via Roma 284, nel centro storico, a pochi minuti a piedi dalla stazione. L'ingresso è autonomo con smart lock dalle 15:00, c'è il WiFi in fibra, la cucina è attrezzata e il patio privato è comodo per il rientro dopo la serata. Gli animali sono sempre ammessi, gratis.
+Roma284 è in Via Roma 284, nel centro storico, a circa 9 minuti a piedi dalla stazione. Il self check-in con smart lock dalle 15:00 ti permette di arrivare quando vuoi, c'è il WiFi in fibra, la cucina è attrezzata, il patio è privato e gli animali sono sempre ammessi gratis. Prenotando in diretta puoi risparmiare fino al 15% in meno.
 
-Prenotando in diretta si può risparmiare fino al 15% in meno. [Controlla le date e prenota il soggiorno](/prenota/).
+Se il weekend ti ispira, [prenota il tuo soggiorno a Roma284](/prenota/) e goditi la città con calma.

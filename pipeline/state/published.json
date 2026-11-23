@@ -72,9 +72,9 @@
     },
     "weekend-a-piacenza": {
       "event_id": "roundup",
-      "date": "2026-11-16",
+      "date": "2026-11-23",
       "title": "weekend roundup",
-      "refreshed": "2026-11-16"
+      "refreshed": "2026-11-23"
     },
     "cibus-tec-2026": {
       "event_id": "cibus-tec-2026",
@@ -1016,7 +1016,55 @@
         "zh-cn": "/zh-cn/blog/mercanteinfiera-2027-parma-zhusu-piacenza/"
       },
       "fair_key": "mercanteinfiera-primavera"
+    },
+    "tm-z498xzkrzek6edazq5jrb2j": {
+      "event_id": "tm-Z498xZKrZek6edaZQ5jrb2j",
+      "date": "2026-11-23",
+      "title": "Cesare Cremonini - AMATOUR - Posti riservati Mastercard",
+      "tier": "international",
+      "kind": "concert",
+      "end_date": "2026-12-16",
+      "paths": [
+        "cremonini-amatour-unipol-forum-assago-dormire-piacenza.md",
+        "en/cremonini-amatour-unipol-forum-assago-stay-piacenza.md"
+      ],
+      "urls": {
+        "it": "/blog/cremonini-amatour-unipol-forum-assago-dormire-piacenza/",
+        "en": "/en/blog/cremonini-amatour-unipol-forum-assago-stay-piacenza/"
+      }
+    },
+    "tm-zg9rmiynyzda1v": {
+      "event_id": "tm-ZG9rmIYnyZda1v",
+      "date": "2026-11-23",
+      "title": "Cesare Cremonini - AMATOUR",
+      "tier": "international",
+      "kind": "concert",
+      "end_date": "2026-12-16",
+      "paths": [
+        "cremonini-amatour-unipol-forum-assago-dormire-piacenza.md",
+        "en/cesare-cremonini-amatour-unipol-forum-assago-stay-piacenza.md"
+      ],
+      "urls": {
+        "it": "/blog/cremonini-amatour-unipol-forum-assago-dormire-piacenza/",
+        "en": "/en/blog/cesare-cremonini-amatour-unipol-forum-assago-stay-piacenza/"
+      }
+    },
+    "tm-z498xzkrzek6edfzq5jrb2j": {
+      "event_id": "tm-Z498xZKrZek6edFZQ5jrb2j",
+      "date": "2026-11-23",
+      "title": "Cesare Cremonini - AMATOUR - Posti riservati Mastercard",
+      "tier": "international",
+      "kind": "concert",
+      "end_date": "2026-12-15",
+      "paths": [
+        "cremonini-amatour-unipol-forum-assago-dormire-piacenza.md",
+        "en/cremonini-amatour-unipol-forum-assago-stay-piacenza.md"
+      ],
+      "urls": {
+        "it": "/blog/cremonini-amatour-unipol-forum-assago-dormire-piacenza/",
+        "en": "/en/blog/cremonini-amatour-unipol-forum-assago-stay-piacenza/"
+      }
     }
   },
-  "focus_index": 4
+  "focus_index": 0
 }
