@@ -1,44 +1,43 @@
 ---
-title: "Il prossimo weekend a Piacenza: mattoncini e musica"
-description: "Weekend a Piacenza 28-29 novembre: PIACE MATTONCINI a Piacenza Expo e l'Orchestra Sinfonica di Milano al Teatro Municipale. Concerti a Milano in treno."
-pubDate: 2026-11-23
+title: "Weekend a Piacenza: eventi tra Milano e Parma"
+description: "Il prossimo weekend a Piacenza e dintorni: Parma Comics and Games il 5–6 dicembre, concerti a Milano e i big di dicembre all'Unipol Forum. Guida pratica."
+pubDate: 2026-11-30
 category: "Eventi"
 lang: "it"
 translationKey: "weekend-a-piacenza"
 ---
 
-Il weekend del 28 e 29 novembre a Piacenza ha due appuntamenti da segnare: una fiera dedicata ai mattoncini a Piacenza Expo e un concerto sinfonico al Teatro Municipale. Chi vuole allargare il programma trova anche diversi concerti a Milano, comodamente raggiungibile in treno.
+Questa settimana il calendario non segnala grandi eventi dentro Piacenza, ma i dintorni sono vivacissimi: una fiera a Parma nel weekend e una serie di concerti a Milano. Piacenza resta una base comoda per muoversi tra le due città, con il treno a due passi dalla stazione. Ecco cosa abbiamo selezionato.
 
 ## Concerti e musica
 
-**Orchestra Sinfonica di Milano** 
-Quando: sabato 28 novembre, ore 20:30. 
-Dove: Teatro Municipale, Piacenza. 
-Perché vale: è la serata giusta per chi cerca un concerto in città, a pochi passi dal centro storico. Il programma completo è sul [calendario dei Teatri di Piacenza](https://teatripiacenza.it/calendario/).
+**A Milano, tra martedì e venerdì**
+
+- **Marco Mengoni – Residency Allo Sbagliato**: 1, 2 e 4 dicembre, Allo Sbagliato – Teatro Principe, Milano. Tre date di una residency in un teatro: una buona occasione per chi vuole vedere l'artista in un contesto diverso dai grandi palasport.
+- **Vegas Jones – Chicnisello, 10 anni dall'inizio di tutto**: 1 dicembre, Fabrique, Milano. Una serata dedicata ai dieci anni di carriera.
+- **Live Session – Allo Sbagliato**: 3 dicembre, Allo Sbagliato – Teatro Principe, Milano. Line-up con faccianuvola, Settembre, Anna and the Vulkan, Mazzariello e Primogenito: la scelta giusta per scoprire nomi nuovi in una sola sera.
+- **Kodaline – Farewell Tour**: 3 dicembre, Alcatraz, Milano. Una tappa del tour d'addio della band irlandese.
+- **Davide Boosta Dileo**: 4 dicembre, Chiesa di San Vincenzo in Prato, Milano. Un concerto in una location insolita, per chi cerca qualcosa di diverso.
+- **Murda – UZAY TOUR**: 4 dicembre, Santeria Toscana 31, Milano.
+- **CARA CALMA**: 4 dicembre, Q-HUB, Milano.
+
+**Da segnare in agenda: i grandi concerti all'Unipol Forum di Assago**
+
+- **Lucio Corsi – Palasport 2026**: 11 dicembre, Unipol Forum, Assago.
+- **Cesare Cremonini – AMATOUR**: 15 e 16 dicembre, Unipol Forum, Assago.
+
+Se stai pensando di andare, un'idea pratica è dormire a Piacenza e raggiungere Milano in treno, evitando traffico e parcheggi. Per i dettagli sugli spostamenti c'è la guida su [come arrivare](/come-arrivare/).
 
 ## Fiere
 
-**PIACE MATTONCINI** 
-Quando: sabato 28 e domenica 29 novembre. 
-Dove: Piacenza Expo. 
-Perché vale: un appuntamento di due giorni per gli appassionati di mattoncini, facile da inserire in un weekend in città. Per altre date in calendario, guarda la pagina sulle [fiere a Piacenza](/fiere/).
+- **Parma Comics and Games**: 5 e 6 dicembre, Fiere di Parma. Il fine settimana dedicato a fumetto e gioco, comodo da raggiungere da Piacenza. Per altre date di fiere nella zona, consulta il [calendario delle fiere](/fiere/).
 
-## Fuori città: concerti a Milano
+## In città
 
-Se ti va di muoverti, Milano è a poco più di mezz'ora–un'ora di treno da Piacenza, a seconda della corsa. Ecco alcune date vicine al weekend:
+Per il weekend a Piacenza, il centro storico è l'ideale per una passeggiata senza fretta, tra caffè e vie tranquille. Altre idee e segnalazioni sono nella pagina [eventi a Piacenza](/eventi-milano/).
 
-- **Marco Mengoni – Residency Allo Sbagliato**: Allo Sbagliato - Teatro Principe, sabato 28 e domenica 29 novembre (e ancora il 1° e il 2° dicembre).
-- **Sayf, Matsby – Allo Sbagliato**: venerdì 27 novembre, Allo Sbagliato - Teatro Principe.
-- **Saint Levant – AFANDI WORLD TOUR**: giovedì 26 novembre, Alcatraz.
-- **Polyphia – BE NOT AFRAID World Tour**: mercoledì 25 novembre, Alcatraz.
-- **Freya Skye – Stars Align Tour**: mercoledì 25 novembre, Fabrique.
-- **KNEECAP**: martedì 24 novembre, Alcatraz.
-- **Vegas Jones – Chicnisello – 10 Anni Dall'inizio di Tutto**: martedì 1° dicembre, Fabrique.
+## Dove dormire
 
-Prima di partire, verifica orari e disponibilità sui canali ufficiali di ciascun evento. Per altre idee, trovi una panoramica negli [eventi a Piacenza](/eventi-milano/).
+Roma284 è un appartamento boutique nel centro storico di Piacenza, a circa 9 minuti a piedi dalla stazione: comodo per partire in treno verso Milano o Parma e rientrare a fine serata con il self check-in dalle 15:00, senza dover rispettare orari di reception. Ci sono 2 locali, cucina attrezzata, patio privato e WiFi in fibra, e gli animali sono sempre ammessi gratis. Prenotando in diretta puoi risparmiare fino al 15% in meno.
 
-## Una base comoda a Piacenza
-
-Roma284 è in Via Roma 284, nel centro storico, a circa 9 minuti a piedi dalla stazione. Il self check-in con smart lock dalle 15:00 ti permette di arrivare quando vuoi, c'è il WiFi in fibra, la cucina è attrezzata, il patio è privato e gli animali sono sempre ammessi gratis. Prenotando in diretta puoi risparmiare fino al 15% in meno.
-
-Se il weekend ti ispira, [prenota il tuo soggiorno a Roma284](/prenota/) e goditi la città con calma.
+[Prenota il tuo soggiorno](/prenota/) e organizza il weekend con calma.
