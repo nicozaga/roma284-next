@@ -1,43 +1,32 @@
 ---
-title: "Weekend a Piacenza: eventi tra Milano e Parma"
-description: "Il prossimo weekend a Piacenza e dintorni: Parma Comics and Games il 5–6 dicembre, concerti a Milano e i big di dicembre all'Unipol Forum. Guida pratica."
-pubDate: 2026-11-30
+title: "Weekend a Piacenza: mercatino di Natale e concerti"
+description: "Weekend a Piacenza: il mercatino dei Mercanti di Qualità e i concerti a Milano e Assago, da Mengoni a Lucio Corsi e Cremonini. Dormi in centro a Roma284."
+pubDate: 2026-12-07
 category: "Eventi"
 lang: "it"
 translationKey: "weekend-a-piacenza"
 ---
 
-Questa settimana il calendario non segnala grandi eventi dentro Piacenza, ma i dintorni sono vivacissimi: una fiera a Parma nel weekend e una serie di concerti a Milano. Piacenza resta una base comoda per muoversi tra le due città, con il treno a due passi dalla stazione. Ecco cosa abbiamo selezionato.
+Dicembre porta a Piacenza le bancarelle natalizie, mentre nell'area milanese il calendario dei concerti si riempie. Ecco cosa segnarsi per i prossimi giorni, con Piacenza come base tranquilla da cui muoversi.
 
 ## Concerti e musica
 
-**A Milano, tra martedì e venerdì**
+I concerti di questa settimana sono a Milano e Assago, comodamente raggiungibili in treno da Piacenza. Meglio verificare sempre orari e disponibilità dei biglietti sui canali ufficiali.
 
-- **Marco Mengoni – Residency Allo Sbagliato**: 1, 2 e 4 dicembre, Allo Sbagliato – Teatro Principe, Milano. Tre date di una residency in un teatro: una buona occasione per chi vuole vedere l'artista in un contesto diverso dai grandi palasport.
-- **Vegas Jones – Chicnisello, 10 anni dall'inizio di tutto**: 1 dicembre, Fabrique, Milano. Una serata dedicata ai dieci anni di carriera.
-- **Live Session – Allo Sbagliato**: 3 dicembre, Allo Sbagliato – Teatro Principe, Milano. Line-up con faccianuvola, Settembre, Anna and the Vulkan, Mazzariello e Primogenito: la scelta giusta per scoprire nomi nuovi in una sola sera.
-- **Kodaline – Farewell Tour**: 3 dicembre, Alcatraz, Milano. Una tappa del tour d'addio della band irlandese.
-- **Davide Boosta Dileo**: 4 dicembre, Chiesa di San Vincenzo in Prato, Milano. Un concerto in una location insolita, per chi cerca qualcosa di diverso.
-- **Murda – UZAY TOUR**: 4 dicembre, Santeria Toscana 31, Milano.
-- **CARA CALMA**: 4 dicembre, Q-HUB, Milano.
-
-**Da segnare in agenda: i grandi concerti all'Unipol Forum di Assago**
-
-- **Lucio Corsi – Palasport 2026**: 11 dicembre, Unipol Forum, Assago.
-- **Cesare Cremonini – AMATOUR**: 15 e 16 dicembre, Unipol Forum, Assago.
-
-Se stai pensando di andare, un'idea pratica è dormire a Piacenza e raggiungere Milano in treno, evitando traffico e parcheggi. Per i dettagli sugli spostamenti c'è la guida su [come arrivare](/come-arrivare/).
-
-## Fiere
-
-- **Parma Comics and Games**: 5 e 6 dicembre, Fiere di Parma. Il fine settimana dedicato a fumetto e gioco, comodo da raggiungere da Piacenza. Per altre date di fiere nella zona, consulta il [calendario delle fiere](/fiere/).
+- **Marco Mengoni – Residency Allo Sbagliato**: 8 dicembre, Allo Sbagliato – Teatro Principe, Milano. Una residency in un teatro: l'occasione per vedere un artista molto amato in un contesto raccolto.
+- **SACE6**: 8 dicembre, Gate Milano. Serata musicale a Milano per chi vuole restare sul live anche a inizio settimana.
+- **Kayhan Kalhor duo, "The Art of Improvisation in Iranian Music"**: 10 dicembre, Chiesa dei Santi Gervaso e Protaso, Milano. Fa parte della rassegna La Musica dei Cieli 2026 e propone un'improvvisazione di tradizione iraniana.
+- **Lucio Corsi – Palasport 2026**: 11 dicembre, Unipol Forum, Assago. Il tour nei palasport per uno dei nomi più apprezzati del momento.
+- **Cesare Cremonini – AMATOUR**: 15, 16, 18, 19 e 21 dicembre, Unipol Forum, Assago. Cinque date ravvicinate per chi vuole scegliere la sera più comoda.
 
 ## In città
 
-Per il weekend a Piacenza, il centro storico è l'ideale per una passeggiata senza fretta, tra caffè e vie tranquille. Altre idee e segnalazioni sono nella pagina [eventi a Piacenza](/eventi-milano/).
+- **Mercatino Natale dei Mercanti di Qualità**: dal 6 al 27 dicembre, Piacenza. Per Natale tornano le bancarelle dei Mercanti di Qualità: una passeggiata ideale per i regali o per un giro tra le proposte della stagione. Per altre idee, dai un'occhiata alla pagina [eventi a Piacenza](/eventi-milano/).
 
-## Dove dormire
+## Dove dormire e come muoversi
 
-Roma284 è un appartamento boutique nel centro storico di Piacenza, a circa 9 minuti a piedi dalla stazione: comodo per partire in treno verso Milano o Parma e rientrare a fine serata con il self check-in dalle 15:00, senza dover rispettare orari di reception. Ci sono 2 locali, cucina attrezzata, patio privato e WiFi in fibra, e gli animali sono sempre ammessi gratis. Prenotando in diretta puoi risparmiare fino al 15% in meno.
+Se ti sposti per un concerto, per lavoro o solo per goderti il mercatino, Piacenza è una base pratica: la stazione è a circa 900 metri dall'appartamento, e il centro storico resta tranquillo anche nei giorni di festa. Per organizzare gli spostamenti, trovi tutte le indicazioni nella guida su [come arrivare](/come-arrivare/).
 
-[Prenota il tuo soggiorno](/prenota/) e organizza il weekend con calma.
+Roma284, in Via Roma 284, ha il self check-in con smart lock dalle 15:00, quindi puoi arrivare con calma anche dopo una serata fuori. C'è il WiFi in fibra, la cucina è attrezzata e gli animali sono sempre ammessi gratis. Prenotando in diretta puoi risparmiare fino al 15% in meno.
+
+[Prenota il tuo soggiorno a Piacenza](/prenota/) e scegli il weekend giusto per te.
