@@ -1,32 +1,58 @@
 ---
-title: "Weekend a Piacenza: mercatino di Natale e concerti"
-description: "Weekend a Piacenza: il mercatino dei Mercanti di Qualità e i concerti a Milano e Assago, da Mengoni a Lucio Corsi e Cremonini. Dormi in centro a Roma284."
-pubDate: 2026-12-07
+title: "Weekend a Piacenza: Siberia, mercatino e concerti"
+description: "Il prossimo weekend a Piacenza: l'inaugurazione della stagione lirica con Siberia al Municipale, il mercatino di Natale e i concerti a Milano e Assago."
+pubDate: 2026-12-14
 category: "Eventi"
 lang: "it"
 translationKey: "weekend-a-piacenza"
 ---
 
-Dicembre porta a Piacenza le bancarelle natalizie, mentre nell'area milanese il calendario dei concerti si riempie. Ecco cosa segnarsi per i prossimi giorni, con Piacenza come base tranquilla da cui muoversi.
+Settimana prima di Natale e agenda piena: a Piacenza si apre la stagione lirica e in centro tornano le bancarelle natalizie. Chi si muove tra Piacenza e Milano trova anche una serie di concerti nei palazzetti e nei teatri milanesi. Ecco le segnalazioni, con date e luoghi.
 
 ## Concerti e musica
 
-I concerti di questa settimana sono a Milano e Assago, comodamente raggiungibili in treno da Piacenza. Meglio verificare sempre orari e disponibilità dei biglietti sui canali ufficiali.
+**Siberia di Umberto Giordano – Inaugurazione Stagione 2026-2027**
+- Quando: 18 dicembre 2026, ore 20:00
+- Dove: Teatro Municipale, Piacenza
+- Perché vale: è l'apertura della stagione, con un'opera in tre atti su libretto di Luigi Illica, eseguita dall'Orchestra dell'Emilia-Romagna Arturo Toscanini e dal Coro del Teatro Municipale di Piacenza.
 
-- **Marco Mengoni – Residency Allo Sbagliato**: 8 dicembre, Allo Sbagliato – Teatro Principe, Milano. Una residency in un teatro: l'occasione per vedere un artista molto amato in un contesto raccolto.
-- **SACE6**: 8 dicembre, Gate Milano. Serata musicale a Milano per chi vuole restare sul live anche a inizio settimana.
-- **Kayhan Kalhor duo, "The Art of Improvisation in Iranian Music"**: 10 dicembre, Chiesa dei Santi Gervaso e Protaso, Milano. Fa parte della rassegna La Musica dei Cieli 2026 e propone un'improvvisazione di tradizione iraniana.
-- **Lucio Corsi – Palasport 2026**: 11 dicembre, Unipol Forum, Assago. Il tour nei palasport per uno dei nomi più apprezzati del momento.
-- **Cesare Cremonini – AMATOUR**: 15, 16, 18, 19 e 21 dicembre, Unipol Forum, Assago. Cinque date ravvicinate per chi vuole scegliere la sera più comoda.
+**Cesare Cremonini – AMATOUR**
+- Quando: 15, 16, 18, 19 e 21 dicembre 2026
+- Dove: Unipol Forum, Assago
+- Perché vale: cinque date nel palazzetto alle porte di Milano, comode da raggiungere restando a Piacenza.
 
-## In città
+**Marco Mengoni – Residency Allo Sbagliato**
+- Quando: 16 e 17 dicembre 2026
+- Dove: Allo Sbagliato – Teatro Principe, Milano
+- Perché vale: due serate della residency milanese.
 
-- **Mercatino Natale dei Mercanti di Qualità**: dal 6 al 27 dicembre, Piacenza. Per Natale tornano le bancarelle dei Mercanti di Qualità: una passeggiata ideale per i regali o per un giro tra le proposte della stagione. Per altre idee, dai un'occhiata alla pagina [eventi a Piacenza](/eventi-milano/).
+**IRAMA – A Chi Ci Sarà Sempre, Palasport 2026**
+- Quando: 16 dicembre 2026
+- Dove: Unipol Dome, Milano
+- Perché vale: una tappa del tour nei palasport.
 
-## Dove dormire e come muoversi
+**Moni Ovadia con le musiche dal vivo di Stefano Albarello – La Musica dei Cieli 2026**
+- Quando: 18 dicembre 2026
+- Dove: Basilica di San Vittore al Corpo, Milano
+- Perché vale: musica dal vivo in una basilica, per una serata diversa dal solito concerto.
 
-Se ti sposti per un concerto, per lavoro o solo per goderti il mercatino, Piacenza è una base pratica: la stazione è a circa 900 metri dall'appartamento, e il centro storico resta tranquillo anche nei giorni di festa. Per organizzare gli spostamenti, trovi tutte le indicazioni nella guida su [come arrivare](/come-arrivare/).
+**ADI OASIS, FreshMula, Il Mago del Gelato**
+- Quando: 18 dicembre 2026
+- Dove: Allo Sbagliato – Teatro Principe, Milano
+- Perché vale: una serata con tre nomi sullo stesso palco.
 
-Roma284, in Via Roma 284, ha il self check-in con smart lock dalle 15:00, quindi puoi arrivare con calma anche dopo una serata fuori. C'è il WiFi in fibra, la cucina è attrezzata e gli animali sono sempre ammessi gratis. Prenotando in diretta puoi risparmiare fino al 15% in meno.
+**Nirvana Day**
+- Quando: 18 dicembre 2026
+- Dove: Legend Club, Milano
+- Perché vale: una serata dedicata ai Nirvana, per chi ama il rock anni Novanta.
 
-[Prenota il tuo soggiorno a Piacenza](/prenota/) e scegli il weekend giusto per te.
+## Fiere e mercatini
+
+**Mercatino Natale dei Mercanti di Qualità**
+- Quando: dal 6 al 27 dicembre 2026
+- Dove: Piacenza
+- Perché vale: per Natale tornano le bancarelle dei Mercanti di Qualità, una passeggiata natalizia facile da abbinare a una serata a teatro. Per altre idee consulta la [guida agli eventi](/eventi-milano/).
+
+## Una base comoda per il weekend
+
+Se vuoi unire l'opera a Piacenza e un concerto a Milano, Roma284 è una base pratica: un appartamento nel centro storico, a due passi dalla stazione, comodamente collegato a Milano in treno. Ci sono il self check-in con smart lock dalle 15:00, il WiFi in fibra, la cucina attrezzata e il patio privato. Gli animali sono sempre ammessi, gratis. Prenotando in diretta si risparmia fino al 15% in meno. Per organizzare il viaggio c'è anche la guida su [come arrivare](/come-arrivare/). Quando hai deciso le date, [prenota il tuo soggiorno](/prenota/).

@@ -72,9 +72,9 @@
     },
     "weekend-a-piacenza": {
       "event_id": "roundup",
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "title": "weekend roundup",
-      "refreshed": "2026-12-07"
+      "refreshed": "2026-12-14"
     },
     "cibus-tec-2026": {
       "event_id": "cibus-tec-2026",
@@ -1097,7 +1097,39 @@
         "it": "/blog/concerto-cremonini-unipol-forum-assago-dove-dormire-piacenza/",
         "en": "/en/blog/cremonini-concert-unipol-forum-assago-where-to-stay-piacenza/"
       }
+    },
+    "tm-zg9rmiynyzefd6": {
+      "event_id": "tm-ZG9rmIYnyZeFd6",
+      "date": "2026-12-14",
+      "title": "Tedua - Palasport 2027",
+      "tier": "international",
+      "kind": "concert",
+      "end_date": "2027-01-31",
+      "paths": [
+        "tedua-unipol-forum-assago-31-gennaio-2027-dormire-piacenza.md",
+        "en/tedua-unipol-forum-assago-31-january-2027-stay-piacenza.md"
+      ],
+      "urls": {
+        "it": "/blog/tedua-unipol-forum-assago-31-gennaio-2027-dormire-piacenza/",
+        "en": "/en/blog/tedua-unipol-forum-assago-31-january-2027-stay-piacenza/"
+      }
+    },
+    "tm-zg9rmiynyzefv7": {
+      "event_id": "tm-ZG9rmIYnyZeFv7",
+      "date": "2026-12-14",
+      "title": "Nothing But Thieves | The Stray Dogs World Tour",
+      "tier": "international",
+      "kind": "concert",
+      "end_date": "2027-01-24",
+      "paths": [
+        "nothing-but-thieves-unipol-forum-assago-24-gennaio-2027-dormire-piacenza.md",
+        "en/nothing-but-thieves-unipol-forum-assago-24-january-2027-stay-piacenza.md"
+      ],
+      "urls": {
+        "it": "/blog/nothing-but-thieves-unipol-forum-assago-24-gennaio-2027-dormire-piacenza/",
+        "en": "/en/blog/nothing-but-thieves-unipol-forum-assago-24-january-2027-stay-piacenza/"
+      }
     }
   },
-  "focus_index": 2
+  "focus_index": 4
 }
