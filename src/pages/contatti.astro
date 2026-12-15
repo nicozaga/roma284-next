@@ -141,23 +141,23 @@ const wa = `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(C.waMsg)}`;
           <Icon name="whatsapp" class="size-5" /> WhatsApp
         </a>
         <a href={`mailto:${SITE.email}`} data-evt="email_click"
-          class="flex items-center justify-center gap-3 rounded-full bg-terracotta px-6 py-4 font-medium text-white transition hover:bg-terracotta-dark">
+          class="flex items-center justify-center gap-3 rounded-full bg-terracotta-dark px-6 py-4 font-medium text-white transition hover:bg-terracotta-deep">
           <Icon name="email" class="size-5" /> {C.email}
         </a>
       </div>
 
       {/* Recapiti completi */}
       <div class="mt-10 space-y-5">
-        <a href={`mailto:${SITE.email}`} data-evt="email_click" class="flex items-center gap-3 text-antracite hover:text-terracotta">
-          <span class="flex size-11 items-center justify-center rounded-full bg-avorio text-terracotta"><Icon name="email" class="size-5" /></span>
+        <a href={`mailto:${SITE.email}`} data-evt="email_click" class="flex items-center gap-3 text-antracite hover:text-terracotta-dark">
+          <span class="flex size-11 items-center justify-center rounded-full bg-avorio text-terracotta-dark"><Icon name="email" class="size-5" /></span>
           <span>{SITE.email}</span>
         </a>
-        <a href={`tel:${SITE.phoneIntl}`} class="flex items-center gap-3 text-antracite hover:text-terracotta">
-          <span class="flex size-11 items-center justify-center rounded-full bg-avorio text-terracotta"><Icon name="chat" class="size-5" /></span>
+        <a href={`tel:${SITE.phoneIntl}`} class="flex items-center gap-3 text-antracite hover:text-terracotta-dark">
+          <span class="flex size-11 items-center justify-center rounded-full bg-avorio text-terracotta-dark"><Icon name="chat" class="size-5" /></span>
           <span>{SITE.phone}</span>
         </a>
         <address class="flex items-center gap-3 text-grigio not-italic">
-          <span class="flex size-11 items-center justify-center rounded-full bg-avorio text-terracotta"><Icon name="pin" class="size-5" /></span>
+          <span class="flex size-11 items-center justify-center rounded-full bg-avorio text-terracotta-dark"><Icon name="pin" class="size-5" /></span>
           <span>Via Roma 284, 29121 Piacenza (PC), Italia</span>
         </address>
       </div>
