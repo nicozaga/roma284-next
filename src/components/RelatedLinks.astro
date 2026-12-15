@@ -25,11 +25,11 @@ const heading = title ?? (locale === "en" ? "Keep exploring" : "Continua a esplo
       items.map((it) => (
         <a
           href={bestPath(it.page, locale)}
-          class="group flex flex-col rounded-2xl border border-antracite/8 bg-white p-6 transition hover:-translate-y-1 hover:border-terracotta/30 hover:shadow-lg hover:shadow-black/5"
+          class="group flex flex-col rounded-2xl border border-antracite/8 bg-white p-6 transition-colors hover:border-antracite/20"
         >
           <h3 class="flex items-center gap-2 text-lg text-antracite">
             {it.title}
-            <Icon name="arrow" class="size-4 text-terracotta transition group-hover:translate-x-1" />
+            <Icon name="arrow" class="size-4 text-terracotta-dark transition group-hover:translate-x-1" />
           </h3>
           <p class="mt-1.5 text-sm leading-relaxed text-grigio">{it.text}</p>
         </a>

@@ -87,44 +87,33 @@ const L = T ?? {
 };
 ---
 
-<section class="bg-salvia/10 py-16 lg:py-24">
+<section class="border-t border-antracite/8 bg-crema py-16 lg:py-24">
   <div class="mx-auto max-w-(--breakpoint-xl) px-6">
     <div class="max-w-2xl">
-      <p class="text-sm font-medium uppercase tracking-[0.2em] text-salvia-dark">
-        {L.eyebrow}
-      </p>
+      <p class="text-sm font-medium text-salvia-dark">{L.eyebrow}</p>
       <h2 class="mt-3 font-display text-3xl text-antracite lg:text-4xl">{title}</h2>
       {subtitle && <p class="mt-4 text-grigio">{subtitle}</p>}
     </div>
 
-    {/* Banner risparmio — il vantaggio economico, in evidenza */}
-    <div
-      data-reveal
-      class="mt-8 flex flex-col gap-4 rounded-2xl bg-terracotta px-6 py-6 text-white sm:flex-row sm:items-center sm:gap-6 lg:px-8"
-    >
-      <span
-        class="inline-flex shrink-0 items-center gap-2 self-start rounded-full bg-white/20 px-4 py-1.5 text-sm font-semibold"
-      >
-        <Icon name="tag" class="size-4" />{L.saveBadge}
-      </span>
-      <div>
-        <p class="font-display text-xl">{L.saveTitle}</p>
-        <p class="mt-1 text-sm leading-relaxed text-crema/95">{L.saveText}</p>
+    <div data-reveal class="mt-10 grid gap-4 lg:grid-cols-5">
+      {/* Il vantaggio economico: la cifra in evidenza, il pannello resta quieto */}
+      <div class="rounded-2xl border border-antracite/8 bg-white p-6 lg:col-span-2 lg:p-8">
+        <p class="font-display text-3xl text-terracotta-dark tabular-nums lg:text-4xl">{L.saveBadge}</p>
+        <p class="mt-4 font-display text-xl text-antracite">{L.saveTitle}</p>
+        <p class="mt-2 text-sm leading-relaxed text-grigio">{L.saveText}</p>
       </div>
-    </div>
 
-    <div class="mt-6 grid gap-6 md:grid-cols-3">
-      {
-        items.map((w) => (
-          <article data-reveal class="rounded-2xl bg-white p-7">
-            <span class="flex size-12 items-center justify-center rounded-full bg-salvia/15 text-salvia-dark">
-              <Icon name={w.icon as any} class="size-6" />
-            </span>
-            <h3 class="mt-4 text-lg text-antracite">{w.title}</h3>
-            <p class="mt-1.5 text-sm leading-relaxed text-grigio">{w.text}</p>
-          </article>
-        ))
-      }
+      <ul class="grid gap-x-8 gap-y-8 rounded-2xl border border-antracite/8 bg-white p-6 sm:grid-cols-3 lg:col-span-3 lg:p-8">
+        {
+          items.map((w) => (
+            <li>
+              <Icon name={w.icon as any} class="size-5 text-salvia-dark" />
+              <h3 class="mt-4 text-lg text-antracite">{w.title}</h3>
+              <p class="mt-2 text-sm leading-relaxed text-grigio">{w.text}</p>
+            </li>
+          ))
+        }
+      </ul>
     </div>
   </div>
 </section>

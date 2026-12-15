@@ -27,15 +27,15 @@ const { eyebrow, title, subtitle, ctaPrimary, ctaSecondary, imageAlt } = Astro.p
     class="absolute inset-0 -z-10 size-full object-cover"
   />
   <div
-    class="absolute inset-0 -z-10 bg-gradient-to-t from-antracite/75 via-antracite/35 to-antracite/20"
+    class="absolute inset-0 -z-10 bg-antracite/55 lg:bg-transparent lg:bg-linear-to-r lg:from-antracite/75 lg:via-antracite/40 lg:to-antracite/10"
   >
   </div>
 
   <div class="mx-auto w-full max-w-(--breakpoint-xl) px-6 py-24">
-    <p class="text-sm font-medium uppercase tracking-[0.25em] text-crema/90">
+    <p class="text-sm font-medium text-crema/90">
       {eyebrow}
     </p>
-    <h1 class="mt-4 max-w-3xl text-4xl text-white sm:text-5xl lg:text-6xl">
+    <h1 class="mt-4 max-w-3xl text-4xl text-balance text-white sm:text-5xl lg:text-6xl">
       {title}
     </h1>
     <p class="mt-5 max-w-xl text-lg text-crema/90">{subtitle}</p>
@@ -44,13 +44,13 @@ const { eyebrow, title, subtitle, ctaPrimary, ctaSecondary, imageAlt } = Astro.p
         href={ctaPrimary.href}
         data-evt="cta_click"
         data-evt-label="hero_primary"
-        class="rounded-full bg-terracotta px-7 py-3.5 font-medium text-white shadow-lg shadow-black/10 transition hover:bg-terracotta-dark"
+        class="rounded-full bg-terracotta-dark px-7 py-3.5 font-medium text-white transition-colors hover:bg-terracotta-deep"
       >
         {ctaPrimary.label}
       </a>
       <a
         href={ctaSecondary.href}
-        class="rounded-full border border-white/40 bg-white/5 px-7 py-3.5 font-medium text-white backdrop-blur-sm transition hover:bg-white/15"
+        class="rounded-full border border-white/50 px-7 py-3.5 font-medium text-white transition-colors hover:bg-white/10"
       >
         {ctaSecondary.label}
       </a>
@@ -60,7 +60,7 @@ const { eyebrow, title, subtitle, ctaPrimary, ctaSecondary, imageAlt } = Astro.p
   <a
     href="#apartment"
     aria-label="Scorri"
-    class="absolute bottom-6 left-1/2 -translate-x-1/2 animate-bounce text-white/80"
+    class="absolute bottom-6 left-1/2 -translate-x-1/2 text-white/70 transition-colors hover:text-white"
   >
     <Icon name="chevron" class="size-7" />
   </a>

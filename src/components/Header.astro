@@ -33,7 +33,7 @@ const switchLocales = localesForPage(page);
     class="mx-auto flex h-16 max-w-(--breakpoint-xl) items-center justify-between gap-4 px-6"
   >
     <a href={home} class="font-display text-xl font-semibold text-antracite">
-      Roma<span class="text-terracotta">284</span>
+      Roma<span class="text-terracotta-dark">284</span>
     </a>
 
     <nav aria-label="Principale" class="hidden items-center gap-7 lg:flex">
@@ -41,7 +41,7 @@ const switchLocales = localesForPage(page);
         nav.map((item) => (
           <a
             href={localizedPath(item.key, locale)}
-            class="text-sm text-grigio transition hover:text-terracotta"
+            class="text-sm text-grigio transition hover:text-terracotta-dark"
           >
             {item.label}
           </a>
@@ -54,7 +54,7 @@ const switchLocales = localesForPage(page);
       {switchLocales.length > 1 && (
       <details class="group relative hidden sm:block">
         <summary
-          class="flex cursor-pointer list-none items-center gap-1 rounded-full px-3 py-2 text-sm text-grigio transition hover:text-terracotta"
+          class="flex cursor-pointer list-none items-center gap-1 rounded-full px-3 py-2 text-sm text-grigio transition hover:text-terracotta-dark"
         >
           <Icon name="globe" class="size-4" />
           <span class="uppercase">{locale === "zh-cn" ? "zh" : locale}</span>
@@ -70,7 +70,7 @@ const switchLocales = localesForPage(page);
                   hreflang={LOCALE_META[loc].htmlLang}
                   class:list={[
                     "block rounded-lg px-3 py-1.5 text-sm transition hover:bg-avorio",
-                    loc === locale ? "font-semibold text-terracotta" : "text-antracite",
+                    loc === locale ? "font-semibold text-terracotta-dark" : "text-antracite",
                   ]}
                 >
                   {LOCALE_META[loc].label}
@@ -84,7 +84,7 @@ const switchLocales = localesForPage(page);
 
       <a
         href={bookHref}
-        class="hidden rounded-full bg-terracotta px-5 py-2 text-sm font-medium text-white transition hover:bg-terracotta-dark sm:inline-block"
+        class="hidden rounded-full bg-terracotta-dark px-5 py-2 text-sm font-medium text-white transition hover:bg-terracotta-deep sm:inline-block"
       >
         {t("cta.check_availability")}
       </a>
@@ -113,7 +113,7 @@ const switchLocales = localesForPage(page);
             }
             <a
               href={bookHref}
-              class="mt-2 rounded-full bg-terracotta px-5 py-3 text-center font-medium text-white"
+              class="mt-2 rounded-full bg-terracotta-dark px-5 py-3 text-center font-medium text-white"
             >
               {t("cta.check_availability")}
             </a>

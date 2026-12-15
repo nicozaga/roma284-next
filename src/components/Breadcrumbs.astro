@@ -15,7 +15,7 @@ const { items } = Astro.props;
       items.map((c, i) => (
         <li class="flex items-center gap-1.5">
           {c.href && i < items.length - 1 ? (
-            <a href={c.href} class="hover:text-terracotta">{c.name}</a>
+            <a href={c.href} class="hover:text-terracotta-dark">{c.name}</a>
           ) : (
             <span class="text-antracite" aria-current="page">{c.name}</span>
           )}

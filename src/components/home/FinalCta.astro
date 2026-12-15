@@ -12,18 +12,20 @@ const { title, text, buttonLabel, message = "Ciao, vorrei info su Roma284" } = A
 const wa = `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(message)}`;
 ---
 
-<section class="bg-terracotta">
-  <div class="mx-auto max-w-(--breakpoint-xl) px-6 py-16 text-center lg:py-20">
-    <h2 class="font-display text-3xl text-white lg:text-4xl">{title}</h2>
-    <p class="mx-auto mt-3 max-w-xl text-crema/90">{text}</p>
+<section class="border-t border-antracite/8 bg-crema">
+  <div class="mx-auto flex max-w-(--breakpoint-xl) flex-col gap-6 px-6 py-14 lg:flex-row lg:items-center lg:justify-between lg:py-16">
+    <div>
+      <h2 class="font-display text-3xl text-antracite">{title}</h2>
+      <p class="mt-2 max-w-xl text-grigio">{text}</p>
+    </div>
     <a
       href={wa}
       target="_blank"
       rel="noopener"
       data-evt="whatsapp_click"
-      class="mt-7 inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 font-medium text-terracotta transition hover:bg-crema"
+      class="inline-flex shrink-0 items-center gap-2 self-start rounded-full border border-antracite/20 bg-white px-7 py-3.5 font-medium text-antracite transition-colors hover:border-antracite/40 lg:self-center"
     >
-      <Icon name="whatsapp" class="size-5" />
+      <Icon name="whatsapp" class="size-5 text-salvia-dark" />
       {buttonLabel}
     </a>
   </div>
